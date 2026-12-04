@@ -1,0 +1,6 @@
+pandas
+scikit-learn
+matplotlib
+google-genai
+python-dotenv
+jupyter
